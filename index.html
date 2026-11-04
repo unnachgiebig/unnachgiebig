@@ -4,36 +4,87 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Unnachgiebig</title>
-<meta name="description" content="Unnachgiebig: what listed companies are building, in the words of the founders who run them. Coming soon.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Host+Grotesk:wght@400;700&display=swap">
-<style>
-  :root { color-scheme: light; --paper: #FFFFFF; --ink: #111111; --muted: #5E5E5E; --red: #D5281F; }
-  * { box-sizing: border-box; }
-  html, body { height: 100%; }
-  body {
-    margin: 0; background: var(--paper); color: var(--ink);
-    font-family: "Host Grotesk", "Helvetica Neue", Arial, sans-serif;
-    display: flex; align-items: center; justify-content: center;
-    padding-inline: 20px;
-  }
-  main { width: min(100%, 960px); container-type: inline-size; }
-  .word {
-    display: block; font-family: "Big Shoulders Display", "Arial Narrow", sans-serif;
-    font-weight: 900; font-size: calc(100cqw / 5.1025); line-height: .82;
-    letter-spacing: -.02em; white-space: nowrap; margin: 0;
-  }
-  .rule { display: block; height: max(6px, 1.1cqw); background: var(--red); margin-top: 2.2cqw; }
-  p { margin: 28px 0 0; font-size: 18px; color: var(--muted); }
-</style>
+<meta name="description" content="The market changes its mind. They don’t. What founders are building, in their own words.">
+<link rel="canonical" href="https://unnachgiebig.ch/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Unnachgiebig">
+<meta property="og:title" content="Unnachgiebig">
+<meta property="og:description" content="The market changes its mind. They don’t. What founders are building, in their own words.">
+<meta property="og:url" content="https://unnachgiebig.ch/">
+<meta name="twitter:card" content="summary">
+<style>body{margin:0}</style>
 </head>
 <body>
-<main>
-  <h1 class="word">UNNACHGIEBIG</h1>
-  <span class="rule" aria-hidden="true"></span>
-  <p>Coming soon.</p>
-</main>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;1,7..72,400&family=Host+Grotesk:wght@400;700;800&family=Big+Shoulders+Display:wght@900&display=swap">
+<style>
+:root{--paper:#FFFFFF;--ink:#111111;--ink-2:#3F3F3F;--muted:#5E5E5E;--rule:#E7E5E2;--red:#D5281F;
+  --sans:"Host Grotesk","Helvetica Neue",Arial,sans-serif;--num:"Big Shoulders Display","Arial Narrow",sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);padding-inline:20px;padding-block:0 80px}
+.wrap{max-width:1200px;margin-inline:auto}
+.mast{display:flex;justify-content:flex-end;gap:24px;padding-block:24px 0;font-size:15px}
+.mast a{color:var(--ink-2);text-decoration:none}
+.hero{container-type:inline-size;padding-block:56px 48px}
+.hero h1{margin:0;font-family:var(--num);font-weight:900;font-size:calc(100cqw / 5.1025);line-height:.82;letter-spacing:-.02em;white-space:nowrap}
+.hero .rule{display:block;height:max(6px,1.1cqw);background:var(--red);margin-top:2.2cqw}
+.hero p{margin:28px 0 0;font-size:clamp(22px,3vw,32px);font-weight:800;letter-spacing:-.01em}
+.hero .sub{margin-top:10px;font-family:'Literata',Georgia,serif;font-weight:400;font-size:18px;color:var(--ink-2)}
+.pw{container-type:inline-size;max-width:1200px;margin:36px auto 0}
+.poster{position:relative;overflow:hidden;background:var(--c);color:#111;aspect-ratio:16/9;font-family:var(--sans)}
+.p-top{position:absolute;top:3cqw;left:3.33cqw;right:3.33cqw;display:flex;justify-content:space-between;font-size:1.83cqw;line-height:1}
+.p-top b{font-weight:700}
+.p-text{position:absolute;top:9.33cqw;left:66.7cqw;width:30cqw;display:flex;flex-direction:column;gap:1.5cqw}
+.p-sub{font-size:1.83cqw;font-weight:700;line-height:1.2}
+.p-rule{height:.25cqw;background:#111}
+.p-hook{font-size:3.67cqw;font-weight:800;line-height:1;letter-spacing:-.02em;color:#fff}
+.p-hook.dark{color:#111}
+.p-num{position:absolute;left:3.33cqw;bottom:calc(-7cqw / var(--em,1.634));font-family:var(--num);font-weight:900;font-size:calc(58.7cqw / var(--em,1.634));line-height:.8;letter-spacing:-.04em;color:#111;white-space:nowrap}
+.p-sig{position:absolute;right:3.33cqw;bottom:2.7cqw;font-size:1.67cqw}
+@container (max-width: 520px){
+  .poster{aspect-ratio:auto;display:flex;flex-direction:column;padding:5cqw 5cqw 0}
+  .p-top,.p-text,.p-num,.p-sig{position:static}
+  .p-top{order:1;font-size:4.2cqw}
+  .p-sig{order:2;align-self:flex-end;font-size:3.4cqw;margin-top:1.5cqw}
+  .p-text{order:3;width:auto;gap:3cqw;margin-top:6cqw}
+  .p-sub{font-size:4.6cqw}
+  .p-rule{height:.7cqw}
+  .p-hook{font-size:8.4cqw}
+  .p-num{order:4;font-size:calc(90cqw / var(--em,1.634));margin-top:8cqw;margin-bottom:calc(-10.8cqw / var(--em,1.634))}
+}
+.pw{margin:0}
+.karte{margin:0 0 56px}
+.pl{display:block;text-decoration:none;color:inherit}
+.pl:hover .poster{filter:brightness(1.04)}
+.pl:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.cap{margin:12px 0 0;font-size:14px;color:var(--muted)}
+.cap a{color:var(--ink-2);text-underline-offset:3px}
+footer{margin-top:48px;font-size:13px;line-height:1.6;color:var(--muted)}
+</style>
+<div class="wrap">
+<nav class="mast" aria-label="Main"><a href="/about/">About</a><a href="https://unnachgiebig.substack.com/?ref=site">Newsletter</a></nav>
+<header class="hero">
+<h1>UNNACHGIEBIG</h1><span class="rule" aria-hidden="true"></span>
+<p>The market changes its mind. They don’t.</p>
+<p class="sub">What founders are building, in their own words, with every source. No prices, no tips.</p>
+</header>
+<article class="karte"><a class="pl" href="/duolingo/?ref=home" aria-label="Duolingo: Luis von Ahn plans “to dedicate my life to building a future in which, through technology, every person on this planet has access to the best quality of education.”"><div class="pw" style="--c:#58A700"><div class="poster" role="img" aria-label="About 15 million people whose Duolingo streak has lasted a year or longer. One lesson, every single day. The hardest part of learning is staying motivated.">
+  <div class="p-top" aria-hidden="true"><b>Duolingo</b><span>No. 01</span></div>
+  <div class="p-text" aria-hidden="true">
+    <div class="p-sub">people whose Duolingo streak has lasted a year or longer.</div>
+    <div class="p-rule"></div>
+    <div class="p-hook">One lesson, every single day.</div>
+    <div class="p-hook dark">The hardest part of learning is staying motivated.</div>
+  </div>
+  <div class="p-num" aria-hidden="true" style="--em:1.414">15M</div>
+  <div class="p-sig" aria-hidden="true">UNNACHGIEBIG</div>
+</div></div></a><p class="cap"><a href="/duolingo/?ref=home">Duolingo</a> · 4 November 2026 · <a href="/duolingo/de/?ref=home" lang="de">Deutsch</a></p></article>
+<section class="sub-box" style="max-width:660px;margin:56px auto 0;padding:22px 0 0;border-top:2px solid #111111;font-family:'Host Grotesk','Helvetica Neue',Arial,sans-serif"><p style="margin:0 0 4px;font-weight:700;font-size:17px">New notes by email</p><p style="margin:0 0 14px;font-size:15px;color:#3F3F3F">One note when it is ready. No prices, no tips.</p><a href="https://unnachgiebig.substack.com/subscribe?ref=site" style="display:inline-block;padding:11px 18px;background:#111111;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:15px">Subscribe on Substack</a></section>
+
+<footer>Unnachgiebig comes from Switzerland. It is not investment advice. Each note says at the end whether I hold shares in the company.</footer>
+</div>
+
 <script data-goatcounter="https://unnachgiebig.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
